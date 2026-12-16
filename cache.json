@@ -10,7 +10,18 @@
       "title": "Nader Dabit",
       "feedUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UC7mca3O0DmdSG2Cr80sOD7g",
       "siteUrl": "https://www.youtube.com/channel/UC7mca3O0DmdSG2Cr80sOD7g",
-      "articles": []
+      "articles": [
+        {
+          "id": "https://www.youtube.com/watch?v=FnJq-R-mdww",
+          "author": null,
+          "description": "",
+          "link": "https://www.youtube.com/watch?v=FnJq-R-mdww",
+          "publishedOn": "2026-12-15T00:39:24.000Z",
+          "wordCount": null,
+          "title": "I Asked 100 AI Agents to Build Their Own Version of GTA 6 | How to Orchestrate 100+ VMs in Parallel",
+          "imageUrl": null
+        }
+      ]
     }
   ],
   "cliVersion": "1.15.1"
